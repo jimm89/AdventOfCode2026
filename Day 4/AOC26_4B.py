@@ -24,11 +24,6 @@ def min_instructions(line):
         if good(f, line):
             return f
 
-whole = ""
-
-for line in inp:
-    whole += line
-
-ans = min_instructions(whole)
+ans = min_instructions(''.join(inp))
 
 print(ans)
